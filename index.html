@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شفرة المستقبل — خدمات البرمجة</title>
+<style>
+/* عام */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+}
+
+/* الهيدر */
+header {
+    background: linear-gradient(90deg, #4a00e0, #8e2de2);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 1.2em;
+}
+
+/* شريط التنقل */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #6a1b9a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 15px 0;
+    display: block;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #4a148c;
+}
+
+/* القسم الرئيسي */
+section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2em;
+    color: #4a148c;
+}
+
+/* بطاقة الخدمة */
+.service-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card h3 {
+    margin-top: 0;
+    color: #6a1b9a;
+}
+
+.service-card p {
+    font-size: 1em;
+    margin: 10px 0;
+}
+
+/* شبكة البطاقات */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* قسم الأسعار */
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+.price-table th, .price-table td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+}
+
+.price-table th {
+    background: #6a1b9a;
+    color: white;
+}
+
+/* اللغات */
+.languages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.language {
+    background: #8e2de2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.language:hover {
+    background: #4a148c;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #6a1b9a;
+    color: white;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>   assem tech</h1>
+    <p>كل خدمات البرمجة والتطوير تحت سقف واحد</p>
+</header>
+
+<nav>
+    <a href="#services">خدماتنا</a>
+    <a href="#languages">لغات البرمجة</a>
+    <a href="#pricing">الأسعار</a>
+</nav>
+
+<section id="services">
+    <h2>خدمات البرمجة</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>تطوير مواقع الويب</h3>
+            <p>تصميم وبرمجة مواقع جذابة ومتوافقة مع كل الأجهزة.</p>
+        </div>
+        <div class="service-card">
+            <h3>تطوير تطبيقات الهواتف</h3>
+            <p>أندرويد وiOS مع واجهات سهلة الاستخدام وتجربة مستخدم ممتازة.</p>
+        </div>
+        <div class="service-card">
+            <h3>برمجة الألعاب</h3>
+            <p>ألعاب 2D و3D لأجهزة الكمبيوتر والموبايل مع رسومات عالية الجودة.</p>
+        </div>
+        <div class="service-card">
+            <h3>ذكاء اصطناعي وتعلم الآلة</h3>
+            <p>حلول ذكاء اصطناعي وتعلم آلي لتطوير أعمالك وتحليل البيانات.</p>
+        </div>
+        <div class="service-card">
+            <h3>أمن سيبراني</h3>
+            <p>حماية أنظمةك من الاختراق وتأمين بياناتك بشكل احترافي.</p>
+        </div>
+        <div class="service-card">
+            <h3>خدمات استشارية</h3>
+            <p>تقديم استشارات تقنية واستراتيجيات تطوير البرمجيات.</p>
+        </div>
+    </div>
+</section>
+
+<section id="languages">
+    <h2>لغات البرمجة التي نتقنها</h2>
+    <div class="languages">
+        <div class="language">Python</div>
+        <div class="language">JavaScript</div>
+        <div class="language">Java</div>
+        <div class="language">C++</div>
+        <div class="language">C#</div>
+        <div class="language">PHP</div>
+        <div class="language">HTML & CSS</div>
+        <div class="language">Swift</div>
+        <div class="language">Kotlin</div>
+        <div class="language">SQL</div>
+        <div class="language">R</div>
+        <div class="language">Go</div>
+    </div>
+</section>
+
+<section id="pricing">
+    <h2>الأسعار</h2>
+    <table class="price-table">
+        <tr>
+            <th>الخدمة</th>
+            <th>السعر</th>
+        </tr>
+        <tr>
+            <td>تطوير مواقع الويب</td>
+            <td>من 1500 ريال</td>
+        </tr>
+        <tr>
+            <td>تطبيقات الهواتف</td>
+            <td>من 2500 ريال</td>
+        </tr>
+        <tr>
+            <td>برمجة الألعاب</td>
+            <td>من 5000 ريال</td>
+        </tr>
+        <tr>
+            <td>ذكاء اصطناعي</td>
+            <td>من 4000 ريال</td>
+        </tr>
+        <tr>
+            <td>أمن سيبراني</td>
+            <td>من 2000 ريال</td>
+        </tr>
+        <tr>
+            <td>استشارات برمجية</td>
+            <td>حسب الاتفاق</td>
+        </tr>
+    </table>
+</section>
+
+<footer>
+    <p> ادارة عاصم احمد   عاصم تيك   -      </p>
+</footer>
+
+</body>
+</html>
